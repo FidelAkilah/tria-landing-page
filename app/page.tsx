@@ -67,12 +67,14 @@ export default function TriaLandingPage() {
       <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-amber-950/95 backdrop-blur-lg shadow-lg' : 'bg-transparent'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-gradient-to-br from-amber-400 to-orange-400 rounded-lg flex items-center justify-center shadow-lg shadow-amber-500/30">
-                <span className="text-amber-950 font-bold text-xl">T</span>
-              </div>
-              <span className="text-2xl font-bold text-white">TRIA</span>
-            </div>
+          <div className="flex items-center space-x-3">
+            <img 
+              src="/logotria.png" 
+              alt="TRIA Logo" 
+              className="h-12 w-auto"
+            />
+            <span className="text-2xl font-bold text-white">TRIA</span>
+          </div>
 
             <div className="hidden md:flex items-center space-x-8">
               <a href="#features" className="text-gray-300 hover:text-amber-400 transition">Fitur</a>
@@ -434,12 +436,14 @@ export default function TriaLandingPage() {
       {/* Footer */}
       <footer className="py-12 px-4 sm:px-6 lg:px-8 border-t border-white/10">
         <div className="max-w-7xl mx-auto text-center">
-          <div className="flex items-center justify-center space-x-2 mb-4">
-            <div className="w-10 h-10 bg-gradient-to-br from-amber-400 to-orange-400 rounded-lg flex items-center justify-center shadow-lg shadow-amber-500/30">
-              <span className="text-amber-950 font-bold text-xl">T</span>
-            </div>
-            <span className="text-2xl font-bold text-white">TRIA</span>
-          </div>
+        <div className="flex items-center justify-center space-x-3 mb-4">
+          <img 
+            src="/logotria.png" 
+            alt="TRIA Logo" 
+            className="h-12 w-auto"
+          />
+          <span className="text-2xl font-bold text-white">TRIA</span>
+        </div>
           <p className="text-gray-400 mb-2">Konservasi Tarian Nusantara melalui AI Computer Vision</p>
           <p className="text-gray-500 text-sm">
             © 2025 TRIA - Little Vietnam Team | Universitas Indonesia
